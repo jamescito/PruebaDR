@@ -1,0 +1,21 @@
+# Ignorar base de datos SQLite
+*.db
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+venv/
+.env/
+
+# Archivos de backup
+*.bak
+*.swp
+*.tmp
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+/prueba.py
